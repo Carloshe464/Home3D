@@ -1,0 +1,27 @@
+﻿# Android Studio / Gradle
+.gradle/
+**/build/
+local.properties
+
+# IDE and OS state
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing keys and machine-local configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+secrets.properties
+keystore.properties
+
+# Generated packages and private working material
+*.apk
+*.aab
+*.apks
+evidencias/
+reserva/

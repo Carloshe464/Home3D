@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Home3D</string>
+    <string name="apps_load_failed">Não foi possível carregar os aplicativos.</string>
+    <string name="action_unavailable">Esta ação não está disponível agora.</string>
+    <string name="voice_prompt">O que você quer abrir?</string>
+    <string name="voice_unavailable">O reconhecimento de voz do sistema não está disponível.</string>
+    <string name="voice_no_match">Não encontrei um aplicativo com esse nome.</string>
+    <string name="home_redirect_label">Home3D no botão Início</string>
+    <string name="home_redirect_description">Abre a Home3D quando a tela inicial do Google TV aparece. Não lê o conteúdo da tela, não captura teclas nem gestos e não coleta dados. Desative para voltar à tela inicial do Google TV.</string>
+    <string name="spotify_access_label">Home3D: música do Spotify</string>
+</resources>
